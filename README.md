@@ -1,18 +1,16 @@
-# 👋🧩 Morphe Patches template
+# 👋🧩 JEF1056 Morphe patches
 
-Template repository for Morphe Patches.
+Morphe patch bundle for Parsec Android, by JEF1056.
 
 ## ❓ About
 
-Patches for apps I like.
-
-<!-- TODO: Update this about section with a brief introduction/summary about this repo and what it offers. -->
+Parsec Android fixes: the video freeze fix from JEF1056/parsec-android-freeze-fix, as a Morphe bundle.
 
 ### How to use these patches
 
-Click the button below, or manually add this repo url to Morphe Manager: https://github.com/xyz-user/xyz-patches
+Click the button below, or manually add this repo url to Morphe Manager: https://github.com/JEF1056/parsec-patches
 
-<a href="https://morphe.software/add-source?github=xyz-user/xyz-patches">
+<a href="https://morphe.software/add-source?github=JEF1056/parsec-patches">
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 

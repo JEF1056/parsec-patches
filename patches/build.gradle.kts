@@ -10,15 +10,14 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "io.github.jef1056"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
+        name = "JEF1056 Morphe patches"
+        description = "Parsec Android fixes by JEF1056"
+        source = "git@github.com:JEF1056/parsec-patches.git"
+        author = "JEF1056"
         contact = "na"
         website = "na"
         license = "GPLv3"
