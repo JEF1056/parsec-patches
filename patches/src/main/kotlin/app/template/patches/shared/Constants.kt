@@ -12,7 +12,7 @@ object Constants {
         // what the freeze-fix pipeline consumes. The patch itself guards on the exact
         // libmain.so bytes, so a wrong file type or version fails cleanly.
         apkFileType = ApkFileType.XAPK,
-        appIconColor = 0xFF6C2BD9.toInt(), // Parsec purple
+        appIconColor = 0x6C2BD9, // Parsec purple
         targets = listOf(
             // Only version the binary offsets were verified against.
             AppTarget(
